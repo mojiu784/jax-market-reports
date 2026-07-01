@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amazon 德国站 Wäschesäcke 市场报告</title>
+  <style>
+    :root {
+      --ink: #17202a;
+      --muted: #64748b;
+      --line: #d8dee8;
+      --soft: #f5f7fb;
+      --panel: #ffffff;
+      --accent: #0f766e;
+      --accent-2: #b45309;
+      --danger: #b91c1c;
+      --blue: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      color: var(--ink);
+      background: #eef2f7;
+      line-height: 1.58;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .layout {
+      display: grid;
+      grid-template-columns: 290px minmax(0, 1fr);
+      min-height: 100vh;
+    }
+    aside {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow: auto;
+      padding: 28px 22px;
+      background: #ffffff;
+      border-right: 1px solid var(--line);
+    }
+    aside h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      line-height: 1.25;
+    }
+    aside p {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    nav a {
+      display: block;
+      padding: 7px 0;
+      color: #334155;
+      font-size: 14px;
+    }
+    nav .part {
+      margin-top: 18px;
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+    main {
+      padding: 36px clamp(20px, 4vw, 58px) 80px;
+      max-width: 1260px;
+    }
+    .hero {
+      padding: 34px 0 26px;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 10px 0 12px;
+      font-size: clamp(30px, 4vw, 52px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+    .subtitle {
+      max-width: 880px;
+      color: #475569;
+      font-size: 17px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin: 26px 0;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px;
+      min-height: 120px;
+    }
+    .label {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .value {
+      margin: 8px 0 4px;
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+    .note {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    section {
+      margin: 34px 0 44px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 27px;
+      line-height: 1.18;
+    }
+    h3 {
+      margin: 26px 0 12px;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      margin: 14px 0;
+    }
+    .judgments {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .judgment strong {
+      display: block;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      display: table;
+    }
+    th, td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      text-align: left;
+      font-size: 14px;
+    }
+    th {
+      color: #0f172a;
+      background: #e9eef6;
+      font-weight: 700;
+    }
+    tr:last-child td { border-bottom: 0; }
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #dff4ef;
+      color: #0f766e;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .tag.warn { background: #fff3d6; color: var(--accent-2); }
+    .tag.danger { background: #fee2e2; color: var(--danger); }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .quote {
+      border-left: 4px solid var(--accent);
+      padding: 10px 14px;
+      background: #f7fbfa;
+      color: #334155;
+      margin: 10px 0;
+    }
+    .bar {
+      height: 10px;
+      border-radius: 999px;
+      background: #e2e8f0;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .bar span {
+      display: block;
+      height: 100%;
+      background: var(--accent);
+    }
+    .small { font-size: 13px; color: var(--muted); }
+    footer {
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 980px) {
+      .layout { display: block; }
+      aside { position: static; height: auto; }
+      .cards, .judgments, .grid-2 { grid-template-columns: 1fr; }
+      table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside>
+      <h2>Amazon DE Wäschesäcke</h2>
+      <p>数据基准：2026-07-01<br>来源：Sorftime / SellerSprite / Amazon.de / Amazon Seller</p>
+      <nav>
+        <div class="part">报告前置</div>
+        <a href="#summary">报告摘要</a>
+        <a href="#scope">数据口径</a>
+        <div class="part">Part 01 市场分析</div>
+        <a href="#market">市场基本情况</a>
+        <a href="#keywords">关键词需求</a>
+        <a href="#segments">产品形态分层</a>
+        <div class="part">Part 02 竞品与 VOC</div>
+        <a href="#competitors">Top 竞品</a>
+        <a href="#voc">差评分析</a>
+        <div class="part">Part 03 利润与进入</div>
+        <a href="#profit">利润测算</a>
+        <a href="#recommendation">进入建议</a>
+      </nav>
+    </aside>
+    <main>
+      <header class="hero">
+        <div class="eyebrow">Wäschesäcke · Germany · Amazon</div>
+        <h1>Amazon 德国站 Wäschesäcke 市场进入报告</h1>
+        <p class="subtitle">围绕 Wäschesack / Wäschesäcke / Wäschenetz Waschmaschine / Reise Schmutzwäschebeutel 的搜索需求、首页销量样本、产品形态、差评痛点和利润空间，判断德国站是否值得进入，以及应先做哪一种形态。</p>
+      </header>
+
+      <section id="summary">
+        <div class="cards">
+          <div class="card">
+            <div class="label">核心词月搜索量</div>
+            <div class="value">27,334</div>
+            <div class="note">Wäschesack · Sorftime DE</div>
+          </div>
+          <div class="card">
+            <div class="label">首页 Top100 月销量样本</div>
+            <div class="value">约 7.37 万件</div>
+            <div class="note">由 Top1 4861 / 6.59% 反推</div>
+          </div>
+          <div class="card">
+            <div class="label">核心 CPC</div>
+            <div class="value">€0.32</div>
+            <div class="note">Wäschesack / Wäschenetz</div>
+          </div>
+          <div class="card">
+            <div class="label">类目页可见价格带</div>
+            <div class="value">€4-€19</div>
+            <div class="note">23 个可见商品，中位约 €9</div>
+          </div>
+        </div>
+        <div class="judgments">
+          <div class="panel judgment">
+            <strong>1. 市场可做，但不能只看类目名</strong>
+            Wäschesack 大词搜索量够大，首页 Top100 样本月销约 7.37 万件；但搜索结果混入 Wäschekorb、旅行收纳、真空袋、鞋洗袋，需要按形态拆开进入。
+          </div>
+          <div class="panel judgment">
+            <strong>2. 首选机洗保护网袋，不首选普通大袋</strong>
+            Wäschenetz Waschmaschine 搜索量较小但竞争结果更垂直，Dntorx 多款月销 2,000-4,500 件，差评集中在拉链和破损，改良空间清晰。
+          </div>
+          <div class="panel judgment">
+            <strong>3. 利润关键不是售价，而是尺寸与耐用</strong>
+            主流售价低于 €20，可享受 Home Products 推荐费下调和低价 FBA 方向，但产品必须轻薄小包规，否则广告和履约费会吞掉利润。
+          </div>
+        </div>
+      </section>
+
+      <section id="scope">
+        <h2>报告前置：数据口径</h2>
+        <table>
+          <thead><tr><th>模块</th><th>来源</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>关键词</td><td>Sorftime keyword_detail</td><td>Wäschesack、Wäschesäcke、Wäschenetz Waschmaschine、Wäschesack Reise、Schmutzwäschebeutel Reise</td></tr>
+            <tr><td>首页销量样本</td><td>Sorftime 近15日前3页自然位销量 Top100</td><td>用于估算关键词下可见 Top100 月销量和 Top5 品牌/卖家占比</td></tr>
+            <tr><td>类目竞品</td><td>Amazon.de 类目页</td><td>抓取可见 ASIN、标题、价格、评分、评论数、Bestseller 标识</td></tr>
+            <tr><td>VOC 差评</td><td>SellerSprite review DE</td><td>B075L5ZR9R、B09P88KX75、B0DWSDC71Q、B0FD9GRD6Y 的 1-3 星评论</td></tr>
+            <tr><td>费用</td><td>Amazon Seller 德国定价页</td><td>推荐费、低价 FBA、2026 Home Products 低价费率变更</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="market">
+        <h2>Part 01 市场分析</h2>
+        <h3>市场基本情况</h3>
+        <table>
+          <thead><tr><th>关键词</th><th>月搜索量</th><th>CPC</th><th>竞品数</th><th>Top100 月销样本</th><th>判断</th></tr></thead>
+          <tbody>
+            <tr><td>Wäschesack</td><td>27,334</td><td>€0.32</td><td>66,736</td><td>约 73,763 件</td><td>大词，搜索量最大，但形态混杂</td></tr>
+            <tr><td>Wäschesäcke</td><td>4,998</td><td>€0.32</td><td>74,417</td><td>约 67,951 件</td><td>复数词 Coupon 比例高，竞争更偏促销</td></tr>
+            <tr><td>Wäschenetz Waschmaschine</td><td>2,415</td><td>€0.32</td><td>544</td><td>约 30,913 件</td><td>垂直度高，低评产品占比高，适合切入</td></tr>
+            <tr><td>Wäschesack Reise</td><td>9,657</td><td>€0.39</td><td>95,714</td><td>约 41,782 件</td><td>夏季旺季，但会混入 packing cube 和真空袋</td></tr>
+            <tr><td>Schmutzwäschebeutel Reise</td><td>3,293</td><td>€0.46</td><td>9,722</td><td>约 46,013 件</td><td>旅行意图强，CPC 略高，Amazon 自营介入</td></tr>
+          </tbody>
+        </table>
+        <div class="panel">
+          <span class="tag">市场含义</span>
+          <p>这个市场不是单一“洗衣袋”市场，而是由机洗保护、旅行脏衣、棉布收纳、鞋洗袋、真空/旅行收纳共同挤占搜索结果。真正适合新品切入的是意图清楚、竞品数低、差评改良点明确的 Wäschenetz/Wäschesack Waschmaschine。</p>
+        </div>
+      </section>
+
+      <section id="keywords">
+        <h3>关键词需求与季节性</h3>
+        <table>
+          <thead><tr><th>关键词组</th><th>旺季</th><th>用户意图</th><th>页面/广告动作</th></tr></thead>
+          <tbody>
+            <tr><td>Wäschesack / Wäschesäcke</td><td>均衡</td><td>泛洗衣袋/脏衣袋</td><td>不建议作为唯一主词；用来扩展标题后半和自动广告</td></tr>
+            <tr><td>Wäschenetz Waschmaschine</td><td>1-3月、5月、8月</td><td>机洗保护、防变形、防缠绕</td><td>标题前半、SP 精准、主图展示洗衣机和拉链保护</td></tr>
+            <tr><td>Wäschesack Reise</td><td>6-8月</td><td>旅行、宿舍、露营脏衣收纳</td><td>夏季前 6-8 周建广告组，场景图覆盖行李箱/健身/泳衣</td></tr>
+            <tr><td>Schmutzwäschebeutel Reise</td><td>5-9月</td><td>旅行中湿衣/脏衣隔离</td><td>做防水/透气边界解释，避免绝对防水夸大</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="segments">
+        <h3>产品形态初步分层</h3>
+        <table>
+          <thead><tr><th>形态</th><th>需求信号</th><th>价格带</th><th>评价门槛</th><th>主要风险</th><th>进入角色</th></tr></thead>
+          <tbody>
+            <tr><td>机洗保护网袋套装</td><td>Dntorx 6件套月销 4,569；同品牌多款 2,000+</td><td>€5.79-€10</td><td>中等，可见低评新品多</td><td>拉链坏、网布破、颜色/尺寸不符</td><td><span class="tag">优先</span></td></tr>
+            <tr><td>鞋洗袋</td><td>Teletrogy 月销 3,087；LOONARA 月销 2,677</td><td>€18-€20</td><td>中高，功能承诺强</td><td>鞋码兼容、清洗效果、拉链承压</td><td><span class="tag warn">测试</span></td></tr>
+            <tr><td>棉布/OEKO-TEX 抽绳袋</td><td>类目页 ELES VIDA 评论 2,727；高价可持续款存在</td><td>€13-€19</td><td>中等</td><td>缩水、薄、抽绳断、洗标</td><td><span class="tag warn">品牌款测试</span></td></tr>
+            <tr><td>旅行大容量脏衣袋</td><td>B075L5ZR9R 评论 4,925；搜索量高</td><td>€9-€16</td><td>高</td><td>不透气、印花脱落、面料薄、缝线开</td><td><span class="tag danger">不首发</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="competitors">
+        <h2>Part 02 竞品与消费者分析</h2>
+        <h3>Top 竞品基本情况</h3>
+        <table>
+          <thead><tr><th>ASIN</th><th>品牌/卖家</th><th>形态</th><th>价格</th><th>月销/评论</th><th>策略含义</th></tr></thead>
+          <tbody>
+            <tr><td><a href="https://www.amazon.de/dp/B0DWSDC71Q">B0DWSDC71Q</a></td><td>Dntorx</td><td>6件机洗网袋</td><td>€5.99</td><td>月销 4,569；评论 1,020</td><td>低价套装标杆，适合对标但需做质量升级</td></tr>
+            <tr><td><a href="https://www.amazon.de/dp/B0FD9GRD6Y">B0FD9GRD6Y</a></td><td>Dntorx</td><td>3件蜂窝小网袋</td><td>€5.99</td><td>月销 2,178；评论 400</td><td>低评论也能跑量，说明入口仍开放</td></tr>
+            <tr><td><a href="https://www.amazon.de/dp/B0FH258R8N">B0FH258R8N</a></td><td>Dntorx</td><td>2件 XXL 网袋</td><td>€5.79</td><td>月销 2,175；评论 444</td><td>大号细分有需求，但售价太低</td></tr>
+            <tr><td><a href="https://www.amazon.de/dp/B09P88KX75">B09P88KX75</a></td><td>未标明/多变体</td><td>XXL 网袋/鞋洗袋</td><td>约 €9</td><td>Amazon 可见评论 4,464；差评 203</td><td>拉链差评密集，是产品改良样本</td></tr>
+            <tr><td><a href="https://www.amazon.de/dp/B075L5ZR9R">B075L5ZR9R</a></td><td>旅行大袋</td><td>120L 脏衣袋</td><td>约 €9</td><td>Amazon 可见评论 4,925；差评 61</td><td>老品评价资产强，但差评暴露材质与洗涤问题</td></tr>
+            <tr><td><a href="https://www.amazon.de/dp/B07VCJMPJF">B07VCJMPJF</a></td><td>ELES VIDA</td><td>棉布 2 件套</td><td>约 €17</td><td>评论 2,727</td><td>高客单可持续路线，对供应链和品牌表达要求更高</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="voc">
+        <h3>BSR 竞品差评分析</h3>
+        <div class="grid-2">
+          <div class="panel">
+            <h3>旅行大容量袋：B075L5ZR9R</h3>
+            <div class="quote">“Material leider sehr dünn” · “Feuchte Klamotten bleiben darin feucht” · “Nicht WASCHBAR” · “Nähte sind seitlich gerissen”</div>
+            <table>
+              <thead><tr><th>痛点</th><th>产品动作</th></tr></thead>
+              <tbody>
+                <tr><td>面料薄、承重不敢测试</td><td>标明克重和承重；提手/缝线做拉力测试图</td></tr>
+                <tr><td>不透气，湿衣发闷</td><td>区分透气款和防水款，不要同时承诺</td></tr>
+                <tr><td>印花洗后脱落，污染衣物/洗衣机</td><td>避免大面积印花；若印花必须做水洗测试</td></tr>
+                <tr><td>不能 60 度洗，用户预期落差</td><td>洗涤温度写清楚，开发可 40/60 度机洗版本</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="panel">
+            <h3>机洗网袋：B09P88KX75 / Dntorx</h3>
+            <div class="quote">“Reißverschluss defekt” · “Zip broken after second wash” · “Nach der ersten Benutzung schon kaputt” · “Product not as pictured”</div>
+            <table>
+              <thead><tr><th>痛点</th><th>产品动作</th></tr></thead>
+              <tbody>
+                <tr><td>拉链 1-3 次洗涤后损坏</td><td>升级拉链头、拉链尾止、保护仓；做 20 次洗涤测试</td></tr>
+                <tr><td>洗涤中打开，衣物跑出</td><td>增加弹性拉链保护扣/隐藏仓，主图解释关闭方式</td></tr>
+                <tr><td>网布破、边缘开线</td><td>包边加宽，网布克重分级，XL 款避免过粗孔</td></tr>
+                <tr><td>实物颜色/规格与图片不符</td><td>变体图和套装明细必须一一对应，避免“彩色图发白色货”</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="profit">
+        <h2>Part 03 利润与进入建议</h2>
+        <h3>利润预估计算器</h3>
+        <p class="small">假设：售价含德国 VAT 19%；净销售额 = 售价 / 1.19；Home Products ≤ €20 推荐费按 8% 估算；FBA 与到岸成本为经验估算，最终需用 Seller Central Revenue Calculator 复核。Amazon 官方定价页说明低价 FBA 适用于多数 ≤ €20 商品，并提到 Home Products ≤ €20 推荐费降至 8%。</p>
+        <table>
+          <thead><tr><th>方案</th><th>售价</th><th>净销售额</th><th>推荐费</th><th>FBA估算</th><th>到岸成本</th><th>广告</th><th>贡献利润</th></tr></thead>
+          <tbody>
+            <tr><td>6件机洗网袋套装</td><td>€8.99</td><td>€7.55</td><td>€0.72</td><td>€2.20-2.80</td><td>€1.20-1.60</td><td>€0.80-1.20</td><td>约 €1.23-2.63</td></tr>
+            <tr><td>2件 XXL 网袋</td><td>€9.99</td><td>€8.39</td><td>€0.80</td><td>€2.40-3.10</td><td>€1.50-2.10</td><td>€1.00-1.50</td><td>约 €0.89-2.69</td></tr>
+            <tr><td>鞋洗袋 2件</td><td>€18.99</td><td>€15.96</td><td>€1.52</td><td>€3.00-4.20</td><td>€3.00-4.20</td><td>€1.90-2.80</td><td>约 €3.24-6.54</td></tr>
+            <tr><td>棉布/OEKO-TEX 2件</td><td>€16.99</td><td>€14.28</td><td>€1.36</td><td>€3.20-4.20</td><td>€3.20-4.50</td><td>€1.70-2.50</td><td>约 €1.72-4.82</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="recommendation">
+        <h3>进入建议</h3>
+        <div class="panel">
+          <span class="tag">推荐首发</span>
+          <h3>Wäschenetz Waschmaschine 6er Set：S/M/L/XL 组合</h3>
+          <p>定价建议 €8.99-€10.99。不要做最低价 €5.99 的同款，而是把差评改良点变成可视化卖点：耐用拉链、隐藏拉链仓、加宽包边、细密蜂窝网、20 次洗涤测试、套装尺寸明细。</p>
+          <div class="bar"><span style="width:82%"></span></div>
+          <p class="small">推荐等级：82/100。理由：需求垂直、CPC 低、竞品数少、低评论样本仍能月销 2,000+。</p>
+        </div>
+        <div class="panel">
+          <span class="tag warn">第二优先</span>
+          <h3>Schuhwaschbeutel / 鞋洗袋 2件</h3>
+          <p>售价可做 €18.99-€19.99，利润空间好，但功能承诺更重，必须验证 EU46 鞋码兼容、3D 缓冲结构、拉链承压和洗涤噪音。适合有打样能力后再上。</p>
+        </div>
+        <div class="panel">
+          <span class="tag danger">不建议首发</span>
+          <h3>普通 120L Reise/Schmutzwäsche Wäschesack</h3>
+          <p>大词流量高，但老品评论资产强、价格低、用户投诉集中在材质薄、不透气、印花脱落和不可水洗。除非有极低成本和明确差异化，否则不作为第一款。</p>
+        </div>
+        <table>
+          <thead><tr><th>下一步</th><th>执行内容</th><th>通过标准</th></tr></thead>
+          <tbody>
+            <tr><td>打样</td><td>6件套网袋，2种网布克重，2种拉链保护结构</td><td>20次机洗后拉链不坏、不开袋、边缘不开线</td></tr>
+            <tr><td>Listing</td><td>标题覆盖 Wäschenetz Waschmaschine / Wäschesack Waschmaschine / Wäschebeutel mit Reißverschluss</td><td>主图直接说明尺寸、套装、拉链保护</td></tr>
+            <tr><td>广告</td><td>精准：Wäschenetz Waschmaschine；短语：Wäschesack Waschmaschine；低预算测试 Reise 词</td><td>CPC 控制在 €0.32-€0.45 区间，首月 ACOS 不超过 35%-45%</td></tr>
+            <tr><td>止损</td><td>30天后复盘评分、退货、拉链差评</td><td>拉链/破损差评超过 3 条立即暂停补货并改版</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <footer>
+        <p>生成时间：2026-07-01。此报告为市场进入分析，不构成法律、财务或平台合规承诺。专利/商标/认证需在采购前单独复核。</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
