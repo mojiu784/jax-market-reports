@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amazon 德国站 Wäschesäcke / Schuhwaschbeutel 市场报告</title>
+  <style>
+    :root {
+      --ink: #17202a;
+      --muted: #64748b;
+      --line: #d8dee8;
+      --soft: #f5f7fb;
+      --panel: #ffffff;
+      --accent: #0f766e;
+      --accent-2: #b45309;
+      --danger: #b91c1c;
+      --blue: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      color: var(--ink);
+      background: #eef2f7;
+      line-height: 1.58;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .layout { display: grid; grid-template-columns: 315px minmax(0, 1fr); min-height: 100vh; }
+    aside {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow: auto;
+      padding: 24px 22px;
+      background: #fff;
+      border-right: 1px solid var(--line);
+    }
+    aside h2 { margin: 0 0 8px; font-size: 18px; line-height: 1.25; }
+    aside p { margin: 0 0 18px; color: var(--muted); font-size: 13px; }
+    nav a { display: block; padding: 5px 0; color: #334155; font-size: 14px; }
+    nav .part {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: .02em;
+    }
+    main { padding: 36px clamp(20px, 4vw, 58px) 80px; max-width: 1280px; }
+    .hero { padding: 30px 0 24px; border-bottom: 1px solid var(--line); }
+    .eyebrow { color: var(--accent); font-weight: 800; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
+    h1 { margin: 10px 0 12px; font-size: clamp(30px, 4vw, 50px); line-height: 1.08; letter-spacing: 0; }
+    .subtitle { max-width: 940px; color: #475569; font-size: 17px; }
+    .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 24px 0; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; min-height: 120px; }
+    .label { color: var(--muted); font-size: 13px; }
+    .value { margin: 8px 0 4px; font-size: 25px; font-weight: 850; line-height: 1.1; }
+    .note, .small { color: var(--muted); font-size: 13px; }
+    section { margin: 34px 0 44px; }
+    h2 { margin: 0 0 14px; font-size: 27px; line-height: 1.18; }
+    h3 { margin: 24px 0 12px; font-size: 20px; line-height: 1.2; }
+    h4 { margin: 18px 0 8px; font-size: 16px; }
+    .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px; margin: 14px 0; }
+    .judgments { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .judgment strong { display: block; margin-bottom: 8px; color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: table; }
+    th, td { padding: 10px 11px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; font-size: 14px; }
+    th { color: #0f172a; background: #e9eef6; font-weight: 800; }
+    tr:last-child td { border-bottom: 0; }
+    .tag { display: inline-block; padding: 2px 8px; border-radius: 999px; background: #dff4ef; color: #0f766e; font-size: 12px; font-weight: 800; white-space: nowrap; }
+    .tag.warn { background: #fff3d6; color: var(--accent-2); }
+    .tag.danger { background: #fee2e2; color: var(--danger); }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .quote { border-left: 4px solid var(--accent); padding: 10px 14px; background: #f7fbfa; color: #334155; margin: 10px 0; }
+    .bar { height: 10px; border-radius: 999px; background: #e2e8f0; overflow: hidden; margin-top: 8px; }
+    .bar span { display: block; height: 100%; background: var(--accent); }
+    img.thumb { width: 58px; height: 58px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+    ul { padding-left: 20px; }
+    footer { padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    @media (max-width: 980px) {
+      .layout { display: block; }
+      aside { position: static; height: auto; }
+      .cards, .judgments, .grid-2 { grid-template-columns: 1fr; }
+      table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside>
+      <h2>Amazon DE Wäschesäcke</h2>
+      <p>偏向：Schuhwaschbeutel 鞋洗袋<br>数据基准：2026-07-02<br>来源：Sorftime / SellerSprite / Amazon Seller</p>
+      <nav>
+        <a class="part" href="#summary">报告前置</a>
+        <a href="#summary">报告摘要</a>
+        <a href="#scope">数据口径</a>
+        <a href="#calls">接口计次</a>
+
+        <a class="part" href="#market">PART 01 市场分析</a>
+        <a href="#market-basics">市场基本情况</a>
+        <a href="#trend">BSR 销售与竞争趋势</a>
+        <a href="#keywords">关键词需求与季节性</a>
+        <a href="#content-barrier">内容资产与运营门槛</a>
+        <a href="#forms">产品形态初步分层</a>
+        <a href="#market-summary">市场小结</a>
+
+        <a class="part" href="#product">PART 02 产品分析</a>
+        <a href="#segment-select">细分产品选择</a>
+        <a href="#style-overview">重点款式总览</a>
+        <a href="#shoe-bag">鞋洗袋 2 件套</a>
+        <a href="#laundry-net">洗衣网袋 6 件套</a>
+        <a href="#travel-bag">旅行/脏衣收纳袋</a>
+        <a href="#ranking">横向对比与进入排序</a>
+        <a href="#keyword-opportunity">精准关键词机会</a>
+        <a href="#new-ideas">新款启发</a>
+        <a href="#product-summary">产品分析小结</a>
+
+        <a class="part" href="#competitor">PART 03 竞品与消费者分析</a>
+        <a href="#competitor-basics">BSR 竞品基本情况</a>
+        <a href="#consumer-profile">BSR 竞品消费者画像</a>
+        <a href="#scenarios">BSR 竞品使用场景</a>
+        <a href="#rating-impact">BSR 竞品星级影响度</a>
+        <a href="#motivation">BSR 竞品购买动机</a>
+        <a href="#negative">BSR 竞品差评分析</a>
+        <a href="#positive">BSR 竞品好评解析</a>
+        <a href="#unmet">BSR 竞品未被满足的需求</a>
+        <a href="#patent">相关专利/合规情况</a>
+        <a href="#competitor-summary">竞品分析小结</a>
+
+        <a class="part" href="#profit">PART 04 利润与进入建议</a>
+        <a href="#params">参数调研口径</a>
+        <a href="#top20">Top20 竞品参数</a>
+        <a href="#calculator">利润预估计算器</a>
+        <a href="#recommendation">进入建议</a>
+      </nav>
+    </aside>
+
+    <main>
+      <header class="hero">
+        <div class="eyebrow">JAX Style Market Entry Report</div>
+        <h1>Amazon 德国站 Wäschesäcke 市场报告：偏鞋洗袋方向</h1>
+        <p class="subtitle">结论先行：鞋洗袋不是 Wäschesäcke 里最低 CPC 的形态，但它在德国站有更高客单价、更明确痛点和较低评论壁垒。若供应端能解决拉链锁止、掉色掉绒、EU46 尺码兼容和洗衣机保护，建议优先小批量测试鞋洗袋，而不是继续卷普通低价洗衣网袋。</p>
+      </header>
+
+      <section id="summary">
+        <h2>报告摘要</h2>
+        <div class="cards">
+          <div class="card"><div class="label">Schuhwaschbeutel 月搜索量</div><div class="value">19,593</div><div class="note">Sorftime keyword_detail，DE</div></div>
+          <div class="card"><div class="label">鞋洗袋推荐 CPC</div><div class="value">€0.98</div><div class="note">高于 Wäschesack 的 €0.32</div></div>
+          <div class="card"><div class="label">鞋洗袋竞品数</div><div class="value">14,720</div><div class="note">明显低于 Wäschesack 66,736</div></div>
+          <div class="card"><div class="label">鞋洗袋 Top5 月销</div><div class="value">10,806</div><div class="note">Sorftime 前排样本合计</div></div>
+        </div>
+        <div class="judgments">
+          <div class="panel judgment"><strong>进入判断</strong>建议进入，但必须走“质量改良款”，不要做 €8.99 的普通网袋平替。</div>
+          <div class="panel judgment"><strong>推荐形态</strong>2 件套 Chenille/3D 网布鞋洗袋，主打 EU46、隐藏锁止拉链、白/灰低染色风险。</div>
+          <div class="panel judgment"><strong>最大风险</strong>差评高度集中在拉链打开/坏、掉绒掉色、清洁不彻底、鞋码不兼容。</div>
+        </div>
+      </section>
+
+      <section id="scope">
+        <h2>数据口径</h2>
+        <table>
+          <thead><tr><th>模块</th><th>来源</th><th>用途</th><th>口径说明</th></tr></thead>
+          <tbody>
+            <tr><td>关键词需求</td><td>Sorftime keyword_detail / keyword_trend</td><td>搜索量、CPC、旺季、竞品数量</td><td>德国站 DE；核心词含 Schuhwaschbeutel、Wäschesack、Wäschesäcke、Wäschenetz Waschmaschine。</td></tr>
+            <tr><td>产品池</td><td>Sorftime keyword_search_results</td><td>前排自然位 ASIN、价格、月销量</td><td>重点抓取 Schuhwaschbeutel 前 2 页自然位。</td></tr>
+            <tr><td>竞品详情</td><td>SellerSprite asin_detail</td><td>BSR、价格、评分、评论、A+/视频、重量、变体</td><td>选取鞋洗袋 Top ASIN 与普通洗衣网袋对照 ASIN。</td></tr>
+            <tr><td>VOC</td><td>SellerSprite review</td><td>1-3 星差评与 5 星好评</td><td>重点 ASIN：B0CGWWRBRQ、B0FFBC967H、B0DKDV313K、B0DJKQVYP5。</td></tr>
+            <tr><td>费用</td><td>Amazon Seller Preisgestaltung</td><td>推荐费/FBA 口径参考</td><td>最终费用需用 Seller Central Revenue Calculator 复核。</td></tr>
+            <tr><td>Amazon 类目页</td><td>Amazon.de Wäschesäcke node 3437613031</td><td>类目链接校验</td><td>自动访问返回 Amazon 技术错误页，报告不使用该页抽取数字。</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="calls">
+        <h2>接口计次</h2>
+        <table>
+          <thead><tr><th>接口/页面</th><th>调用次数</th><th>成功</th><th>纳入报告</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>Sorftime keyword_detail</td><td>5</td><td>4</td><td>4</td><td>“Schuhe Waschbeutel Waschmaschine”非热搜词，返回相关词提示，未纳入核心指标。</td></tr>
+            <tr><td>Sorftime keyword_search_results</td><td>2</td><td>2</td><td>2</td><td>Schuhwaschbeutel 自然位第 1-2 页。</td></tr>
+            <tr><td>Sorftime keyword_trend</td><td>3</td><td>3</td><td>3</td><td>鞋洗袋、大词、洗衣网袋趋势。</td></tr>
+            <tr><td>SellerSprite asin_detail</td><td>5</td><td>5</td><td>5</td><td>4 个鞋洗袋 + 1 个洗衣网袋对照。</td></tr>
+            <tr><td>SellerSprite review</td><td>5</td><td>5</td><td>5</td><td>4 组差评 + 1 组好评。</td></tr>
+            <tr><td>Amazon / Amazon Seller 页面</td><td>3</td><td>2</td><td>2</td><td>Amazon 类目页自动访问受限；Amazon Seller 费用页可访问。</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="market">
+        <h2>PART 01 市场分析</h2>
+
+        <h3 id="market-basics">市场基本情况</h3>
+        <table>
+          <thead><tr><th>关键词/形态</th><th>月搜索量</th><th>CPC</th><th>竞品数</th><th>Top 产品信号</th><th>市场含义</th></tr></thead>
+          <tbody>
+            <tr><td>Wäschesack</td><td>27,334</td><td>€0.32</td><td>66,736</td><td>Lifewit 4,861；Dntorx 4,569；SONGMICS 4,334</td><td>大盘稳定，但混入洗衣篮、收纳袋、普通网袋，流量杂。</td></tr>
+            <tr><td>Schuhwaschbeutel</td><td>19,593</td><td>€0.98</td><td>14,720</td><td>Teletrogy 3,087；LOONARA 2,677；CNMTCCO 1,933</td><td>需求明确、客单价高，广告成本高但转化意图更强。</td></tr>
+            <tr><td>Wäschesäcke</td><td>4,998</td><td>€0.32</td><td>74,417</td><td>BoxLegend 5,008；Lifewit 4,861；Dntorx 4,569</td><td>复数大词商品形态更分散，优惠券竞争明显。</td></tr>
+            <tr><td>Wäschenetz Waschmaschine</td><td>2,415</td><td>€0.32</td><td>544</td><td>Dntorx 4,569；Teletrogy 3,087；LOONARA 2,677</td><td>竞品少，但价格低；适合作为流量补充，不宜作为唯一切入点。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="trend">BSR 销售与竞争趋势</h3>
+        <div class="grid-2">
+          <div class="panel">
+            <h4>鞋洗袋趋势</h4>
+            <p>Schuhwaschbeutel 在 Sorftime 趋势中 2024-08 至 2024-10、2025-03 至 2025-08、2026-03 至 2026-05 出现较高搜索；2026-05 搜索量为 25,143，当前 keyword_detail 月搜索量为 19,593，说明不同索引窗口存在差异，但需求不是短期偶发。</p>
+          </div>
+          <div class="panel">
+            <h4>大词趋势</h4>
+            <p>Wäschesack 过去 23 个可见月份基本维持 27k-36k 搜索区间，CPC 2026-05 为 €0.32。它适合作为类目入口词，但具体产品要靠形态词完成转化。</p>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th>形态</th><th>前排集中度</th><th>新进入机会</th><th>竞争判断</th></tr></thead>
+          <tbody>
+            <tr><td>鞋洗袋</td><td>Top5 品牌各 1 款，单品牌最高 8.17%</td><td>高：LOONARA 2025-05 上架，低评论仍月销 2,677</td><td>尚未被单一品牌垄断，适合差评改良切入。</td></tr>
+            <tr><td>普通洗衣网袋</td><td>Dntorx 在 Wäschenetz 样本中 3 款合计 28.85%</td><td>中低：价格已被 €5.79-€5.99 拉低</td><td>低客单、低 CPC，但更容易价格战。</td></tr>
+            <tr><td>旅行/脏衣收纳</td><td>大词中与洗衣篮、真空袋混杂</td><td>中：需求宽但意图不纯</td><td>需要独立旅行场景和收纳套装定位。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="keywords">关键词需求与季节性</h3>
+        <table>
+          <thead><tr><th>词组</th><th>搜索意图</th><th>季节性</th><th>内容放置</th><th>广告动作</th></tr></thead>
+          <tbody>
+            <tr><td>Schuhwaschbeutel</td><td>明确找鞋洗袋</td><td>8 月旺季，3-8 月连续强</td><td>标题前半段、主图、A+ 第一屏</td><td>精准投放；首月 CPC 预算按 €0.98 压测。</td></tr>
+            <tr><td>Wäschesack Schuhe</td><td>鞋袋/鞋洗袋混合</td><td>与鞋洗袋趋势接近</td><td>五点和搜索词</td><td>短语匹配，用于扩量。</td></tr>
+            <tr><td>Wäschenetz Waschmaschine</td><td>洗衣网袋</td><td>1/2/3/5/8 月有峰值</td><td>兼容卖点和后台词</td><td>低 CPC 测试，避免流量过泛。</td></tr>
+            <tr><td>Wäschesack</td><td>大类入口</td><td>均衡</td><td>后台词、类目相关性</td><td>只做低预算探索，避免无效点击。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="content-barrier">内容资产与运营门槛</h3>
+        <div class="panel">
+          <p>鞋洗袋的内容门槛高于普通洗衣网袋。前排产品普遍写 360° Reinigung、Chenille-Fasern、versteckter Reißverschluss、Max EU46、Waschmaschine & Trockner，但差评说明“承诺很容易被验证”。主图必须直接解释：一袋一鞋、EU46 实测、拉链锁止、白鞋不染色、洗涤前需去除大块泥污。</p>
+        </div>
+        <table>
+          <thead><tr><th>资产</th><th>竞品现状</th><th>进入要求</th></tr></thead>
+          <tbody>
+            <tr><td>主图</td><td>多数展示 2 件套和鞋子，但尺寸解释不够</td><td>主图/副图同时放 EU46、39x19/18x32cm、1 鞋/袋建议。</td></tr>
+            <tr><td>A+ / 视频</td><td>Teletrogy、LOONARA、Dntorx 均有 A+；多个有视频</td><td>必须做洗前/洗后、拉链锁止、掉色测试视频。</td></tr>
+            <tr><td>QA 证明</td><td>竞品多写 500 次、20,000 纤维，但差评不买账</td><td>用“20 次洗涤后拉链/掉绒测试”替代空泛承诺。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="forms">产品形态初步分层</h3>
+        <table>
+          <thead><tr><th>形态</th><th>需求信号</th><th>价格带</th><th>评论壁垒</th><th>成本/履约风险</th><th>进入角色</th></tr></thead>
+          <tbody>
+            <tr><td>鞋洗袋 2 件套</td><td>Schuhwaschbeutel 月搜 19,593，前排月销强</td><td>€14.69-€19.99</td><td>低到中，Top 新品 282-1,425 ratings</td><td>体积/重量 320-400g，拉链和面料品控关键</td><td><span class="tag">优先</span></td></tr>
+            <tr><td>普通洗衣网袋 6 件套</td><td>Wäschenetz 竞品仅 544，但大词分流</td><td>€5.79-€5.99</td><td>Dntorx 强势，低价高销</td><td>低成本低客单，利润薄</td><td><span class="tag warn">引流/补充</span></td></tr>
+            <tr><td>旅行鞋袋/脏衣袋</td><td>可承接 Reise/Schmutzwäsche 场景</td><td>€8.99-€12.95</td><td>老品评论多</td><td>材质薄、不可水洗、气味风险</td><td><span class="tag warn">观察</span></td></tr>
+            <tr><td>洗衣篮/收纳袋</td><td>Wäschesack 大词前排有 Lifewit/SONGMICS</td><td>€19.97-€29.99</td><td>品牌和体积壁垒高</td><td>尺寸、运费、退货风险高</td><td><span class="tag danger">不建议首发</span></td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="market-summary">市场小结</h3>
+        <div class="panel">
+          <p>继续分析鞋洗袋是合理的。它在 Wäschesäcke 大类里兼具明确需求、较高价格带和可被产品改良解决的痛点。首发不建议走普通洗衣网袋，因为 Dntorx 已用低价和多变体占据心智；也不建议一开始做大体积收纳袋，因为履约和评论壁垒更高。</p>
+        </div>
+      </section>
+
+      <section id="product">
+        <h2>PART 02 产品分析</h2>
+
+        <h3 id="segment-select">细分产品选择</h3>
+        <table>
+          <thead><tr><th>评价维度</th><th>鞋洗袋</th><th>普通洗衣网袋</th><th>旅行/脏衣袋</th></tr></thead>
+          <tbody>
+            <tr><td>需求容量</td><td>强：月搜 19,593</td><td>中：月搜 2,415，但可吃大词</td><td>中：场景宽但词分散</td></tr>
+            <tr><td>价格空间</td><td>强：€14.99-€19.99</td><td>弱：€5.79-€5.99</td><td>中：€8.99-€12.95</td></tr>
+            <tr><td>差异化</td><td>强：拉链、掉色、EU46、抗噪音</td><td>中：尺寸/网孔/拉链</td><td>中：材质和旅行场景</td></tr>
+            <tr><td>供应验证</td><td>中高：需反复机洗测试</td><td>低：成熟供应</td><td>中：面料和印刷风险</td></tr>
+            <tr><td>结论</td><td><span class="tag">优先开发</span></td><td><span class="tag warn">可做副线</span></td><td><span class="tag warn">观察</span></td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="style-overview">重点款式总览</h3>
+        <table>
+          <thead><tr><th>款式</th><th>用户场景</th><th>获胜属性</th><th>负面风险</th><th>供应检查点</th></tr></thead>
+          <tbody>
+            <tr><td>Chenille 2 件套鞋洗袋</td><td>清洗 Sneaker、运动鞋、童鞋</td><td>洗得更干净、保护鞋和洗衣机、减少撞击声</td><td>掉绒、掉色、拉链开、洗不净</td><td>20 次洗涤、白鞋染色、EU46 一鞋一袋、拉链锁止。</td></tr>
+            <tr><td>带鞋撑/鞋架套装</td><td>高客单、重保护</td><td>防变形、套装感强</td><td>成本高、包装体积大</td><td>鞋撑尺寸、塑料件强度、可解释性。</td></tr>
+            <tr><td>普通网袋套装</td><td>内衣、袜子、毛衣、旅行整理</td><td>低价、多尺寸、复购</td><td>低价同质化</td><td>拉链仓、边缘包边、网布克重。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="shoe-bag">鞋洗袋 2 件套</h3>
+        <div class="panel">
+          <p>推荐作为首发主线：2 件套、白/灰色、可容纳 EU46 单只鞋、隐藏锁止拉链、内层高密度 Chenille 但外层高透水网布。不要首发黄色款，差评里掉色和黄色绒毛污染白鞋的风险太明显。</p>
+        </div>
+        <table>
+          <thead><tr><th>设计点</th><th>证据</th><th>开发要求</th></tr></thead>
+          <tbody>
+            <tr><td>拉链锁止</td><td>LOONARA 差评多次提到 Reißverschluss öffnet sich</td><td>用弹性锁扣/拉链帽仓，洗后不能自行打开。</td></tr>
+            <tr><td>低掉绒</td><td>Teletrogy 差评反复提到 fluff/Fussel</td><td>内绒预洗，黑/白鞋测试后无可见绒毛残留。</td></tr>
+            <tr><td>防染色</td><td>黄色款被投诉染白鞋</td><td>首发白/灰，做 40°C 白布迁移测试。</td></tr>
+            <tr><td>清洁力真实</td><td>“保护但不清洁”是核心差评</td><td>页面明确：重污需预清理；展示轻中度污渍前后对比。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="laundry-net">洗衣网袋 6 件套</h3>
+        <div class="panel">
+          <p>普通洗衣网袋可作为后续副线或组合赠品。Dntorx 6 件套在 Wäschenetz Waschmaschine 词下月销 4,569，价格 €5.99，说明低价套装有需求，但利润空间和品牌差异化都弱。</p>
+        </div>
+
+        <h3 id="travel-bag">旅行/脏衣收纳袋</h3>
+        <div class="panel">
+          <p>旅行鞋袋、脏衣袋可放在 A+ 里做“多场景使用”，但不建议首发独立主款。大词 Wäschesack 前排混杂洗衣篮、收纳袋、真空袋，流量意图更散，转化要求高。</p>
+        </div>
+
+        <h3 id="ranking">横向对比与进入排序</h3>
+        <table>
+          <thead><tr><th>排序</th><th>形态</th><th>理由</th><th>关键风险</th><th>进入动作</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>鞋洗袋 2 件套</td><td>高搜索、高价格、低评论新品可卖</td><td>拉链/掉色/掉绒</td><td>打样 3 个拉链结构，做 20 次机洗测试。</td></tr>
+            <tr><td>2</td><td>带鞋撑鞋洗袋套装</td><td>可冲高客单和差异化</td><td>成本、体积、解释成本</td><td>第二批测试，不作为首发。</td></tr>
+            <tr><td>3</td><td>普通洗衣网袋</td><td>低 CPC 和大词补充</td><td>利润薄、价格战</td><td>作为后续引流 SKU 或赠品。</td></tr>
+            <tr><td>4</td><td>大收纳/洗衣篮</td><td>规模大但偏离鞋洗袋</td><td>履约和评论壁垒高</td><td>本轮不进入。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="keyword-opportunity">精准关键词机会</h3>
+        <table>
+          <thead><tr><th>关键词</th><th>产品形态</th><th>搜索意图</th><th>布局位置</th><th>广告结构</th></tr></thead>
+          <tbody>
+            <tr><td>Schuhwaschbeutel</td><td>鞋洗袋</td><td>强购买</td><td>标题开头 + 主图</td><td>SP 精准，预算最高。</td></tr>
+            <tr><td>Schuhbeutel Waschmaschine</td><td>鞋洗袋</td><td>功能搜索</td><td>标题/五点</td><td>短语匹配。</td></tr>
+            <tr><td>Wäschesack Schuhe</td><td>鞋洗袋/旅行鞋袋</td><td>泛鞋袋</td><td>五点/后台</td><td>低预算探索。</td></tr>
+            <tr><td>Wäschenetz Waschmaschine</td><td>网袋/鞋洗袋兼容</td><td>洗衣保护</td><td>后台/图片文案</td><td>防止无关流量过大。</td></tr>
+            <tr><td>Sneaker Waschbeutel</td><td>鞋洗袋</td><td>场景词</td><td>A+ 和广告词</td><td>Exact/phrase 测转化。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="new-ideas">新款启发</h3>
+        <table>
+          <thead><tr><th>概念</th><th>目标场景</th><th>核心功能</th><th>证据</th><th>验证项</th></tr></thead>
+          <tbody>
+            <tr><td>Lock-Zip Sneaker Wash Bag</td><td>高频洗运动鞋家庭</td><td>锁止拉链 + 白/灰低染色面料</td><td>差评集中在拉链和染色</td><td>20 次机洗，拉链 0 次打开。</td></tr>
+            <tr><td>EU46 Large Fit 2-Pack</td><td>男鞋/大码运动鞋</td><td>一袋一鞋，明确 EU46 兼容</td><td>LOONARA 有 EU44 小、Teletrogy 标 Max EU46</td><td>EU44/46/48 样鞋实测。</td></tr>
+            <tr><td>No-Fluff White Shoe Set</td><td>白鞋用户</td><td>白色低掉绒内层 + 预清洁说明</td><td>黄色绒毛、染白鞋差评</td><td>白鞋残留检测。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="product-summary">产品分析小结</h3>
+        <div class="panel">
+          <p>最终推荐：先做“白/灰 2 件套锁止拉链鞋洗袋”，定价 €17.99-€19.99，主卖点不要空喊 360°，而是用可验证的四个承诺：不掉色、不掉绒、拉链不开、EU46 单鞋兼容。</p>
+        </div>
+      </section>
+
+      <section id="competitor">
+        <h2>PART 03 竞品与消费者分析</h2>
+
+        <h3 id="competitor-basics">BSR 竞品基本情况</h3>
+        <table>
+          <thead><tr><th>图</th><th>ASIN</th><th>品牌</th><th>形态</th><th>价格</th><th>月销</th><th>评分/评论</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td><img class="thumb" src="https://m.media-amazon.com/images/I/41x5eRfpi+L._AC_US200_.jpg" alt=""></td><td>B0CGWWRBRQ</td><td>Teletrogy</td><td>2 件鞋洗袋</td><td>€18.04</td><td>3,087</td><td>4.3 / 1,425 ratings</td><td>BSR Wäschesäcke #3，6 变体，A+ / video。</td></tr>
+            <tr><td><img class="thumb" src="https://m.media-amazon.com/images/I/51+JZT6SrvL._AC_US200_.jpg" alt=""></td><td>B0FFBC967H</td><td>LOONARA Travel</td><td>2 件鞋洗袋</td><td>€19.99</td><td>2,677</td><td>4.3 / 282 ratings</td><td>Amazon's Choice，2025-05 上架，低评论高销。</td></tr>
+            <tr><td><img class="thumb" src="https://m.media-amazon.com/images/I/51kK7fn7Y5L._AC_US200_.jpg" alt=""></td><td>B0DKDV313K</td><td>CNMTCCO</td><td>2 件鞋洗袋</td><td>€14.99</td><td>1,933</td><td>4.5 / 487 ratings</td><td>10% coupon，A+，价格较低。</td></tr>
+            <tr><td><img class="thumb" src="https://m.media-amazon.com/images/I/516QAUSNkGL._AC_US200_.jpg" alt=""></td><td>B0DJKQVYP5</td><td>suzmei</td><td>2 件鞋洗袋</td><td>€14.69</td><td>1,697</td><td>4.5 / 371 ratings</td><td>低评论，主打 360° Reinigungsflaum。</td></tr>
+            <tr><td><img class="thumb" src="https://m.media-amazon.com/images/I/41C6K9nTGNL._AC_US200_.jpg" alt=""></td><td>B0DWSDC71Q</td><td>Dntorx</td><td>6 件洗衣网袋</td><td>€5.99</td><td>4,569</td><td>4.6 / 1,020 ratings</td><td>普通网袋对照，低价强势。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="consumer-profile">BSR 竞品消费者画像</h3>
+        <div class="grid-2">
+          <div class="panel"><h4>核心人群</h4><p>运动鞋/Sneaker 用户、白鞋用户、有孩子的家庭、健身/跑步人群、宿舍/公寓用户。购买触发来自鞋脏但不想手刷，也担心鞋和洗衣机受损。</p></div>
+          <div class="panel"><h4>价格敏感度</h4><p>消费者愿为“省手洗 + 保护鞋/洗衣机”付 €14.99-€19.99，但若清洁结果一般，会迅速认为“贵、不值”。</p></div>
+        </div>
+
+        <h3 id="scenarios">BSR 竞品使用场景</h3>
+        <table>
+          <thead><tr><th>场景</th><th>典型需求</th><th>内容表达</th></tr></thead>
+          <tbody>
+            <tr><td>白色 Sneaker 清洁</td><td>洗后变白、不染色、不挂绒</td><td>白鞋洗前洗后 + 白布迁移测试。</td></tr>
+            <tr><td>儿童/运动鞋</td><td>泥污、汗味、频繁清洗</td><td>轻中度污渍，重污先预清洁。</td></tr>
+            <tr><td>保护洗衣机</td><td>减少撞击和噪音</td><td>搭配毛巾洗、低速/轻柔模式说明。</td></tr>
+            <tr><td>旅行收纳</td><td>脏鞋与衣物分隔</td><td>二次用途，不作为主卖点。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="rating-impact">BSR 竞品星级影响度</h3>
+        <div class="panel">
+          <p>鞋洗袋评分主要被“功能是否兑现”影响。4.3-4.5 的评分看似可接受，但差评里一旦出现“洗衣机门被刮”“鞋被染色”“拉链开导致鞋掉出”，对转化杀伤很大。该品类的星级不是靠外观拉高，而是靠首洗体验守住。</p>
+        </div>
+
+        <h3 id="motivation">BSR 竞品购买动机</h3>
+        <table>
+          <thead><tr><th>动机</th><th>证据</th><th>转化话术</th></tr></thead>
+          <tbody>
+            <tr><td>省去手刷</td><td>好评反复说 Schuhe werden sauber / wieder wie neu</td><td>“不用手刷，轻中度污渍机洗更省力”。</td></tr>
+            <tr><td>保护鞋和洗衣机</td><td>差评/好评都提到噪音和滚筒</td><td>“减少撞击，不等于可替代正确洗涤程序”。</td></tr>
+            <tr><td>白鞋恢复</td><td>白鞋用户反馈强</td><td>“白鞋友好：白/灰低染色材料”。</td></tr>
+            <tr><td>套装价值</td><td>2 件套是主流</td><td>“一袋一鞋，两个同时洗”。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="negative">BSR 竞品差评分析</h3>
+        <table>
+          <thead><tr><th>差评主题</th><th>证据摘要</th><th>业务影响</th><th>产品要求</th><th>内容要求</th></tr></thead>
+          <tbody>
+            <tr><td>拉链打开/坏</td><td>LOONARA、CNMTCCO 多条提到洗中打开或首洗损坏</td><td>直接退货和低星</td><td>锁止拉链 + 拉链仓 + 拉链强度测试</td><td>图片展示闭锁步骤。</td></tr>
+            <tr><td>掉绒/掉色</td><td>Teletrogy 黄色款出现 fluff、Fussel、white shoes turn yellow</td><td>毁鞋风险，信任崩塌</td><td>白/灰低迁移材料，预洗处理</td><td>说明首发无黄色款或黄色款独立测试。</td></tr>
+            <tr><td>清洁不彻底</td><td>多条评论说保护但不清洁，厚材料阻水</td><td>用户认为智商税</td><td>内刷毛与透水性平衡</td><td>标明重污需预处理，避免过度承诺。</td></tr>
+            <tr><td>尺寸不适配</td><td>EU44/46 边界、一个袋装一只鞋</td><td>退货和差评</td><td>明确 EU46 单鞋适配</td><td>尺寸图写“一袋一只成人鞋”。</td></tr>
+            <tr><td>洗衣机配重/噪音</td><td>厚袋吸水后配重异常或撞击</td><td>安全顾虑</td><td>重量控制、排水结构</td><td>推荐搭配毛巾、轻柔程序。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="positive">BSR 竞品好评解析</h3>
+        <div class="grid-2">
+          <div class="panel"><h4>清洁感</h4><p>Teletrogy 5 星好评大量出现“Schuhe werden echt sauber”“wieder wie neu”“Sneaker sind wieder weiß”。说明消费者确实认可“洗净”结果。</p></div>
+          <div class="panel"><h4>保护感</h4><p>好评也提到“Schuhe und Waschmaschine ohne Beschädigung”“减少撞击声”。保护洗衣机是第二核心卖点。</p></div>
+        </div>
+
+        <h3 id="unmet">BSR 竞品未被满足的需求</h3>
+        <table>
+          <thead><tr><th>未满足需求</th><th>重要性</th><th>可解决性</th><th>优先级</th></tr></thead>
+          <tbody>
+            <tr><td>真正可靠的拉链锁止</td><td>极高</td><td>结构可解决</td><td><span class="tag">最高</span></td></tr>
+            <tr><td>不染白鞋、不掉绒</td><td>极高</td><td>材料和预洗可解决</td><td><span class="tag">最高</span></td></tr>
+            <tr><td>EU46 兼容但不过度吸水</td><td>高</td><td>尺寸/面料平衡</td><td><span class="tag">高</span></td></tr>
+            <tr><td>真实清洁边界说明</td><td>高</td><td>内容可解决</td><td><span class="tag warn">高</span></td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="patent">相关专利/合规情况</h3>
+        <div class="panel">
+          <p>本次未做外部专利数据库深检。初步风险集中在功能结构而非图案：锁止拉链、鞋撑结构、内刷毛/多层网布组合、包装外观。采购前需用关键词 `shoe washing bag`, `sneaker washing bag`, `laundry shoe bag`, `Schuhwaschbeutel` 做 EUIPO / Google Patents / Espacenet 检索；此处不构成法律意见。</p>
+        </div>
+
+        <h3 id="competitor-summary">竞品分析小结</h3>
+        <div class="panel">
+          <p>鞋洗袋竞品最大弱点不是“没有卖点”，而是卖点兑现不稳定。新进入者的机会不是多写 360°，而是把拉链、掉色、掉绒、尺寸、洗衣机安全做成可验证证据，并在页面里降低错误使用带来的差评。</p>
+        </div>
+      </section>
+
+      <section id="profit">
+        <h2>PART 04 利润与进入建议</h2>
+
+        <h3 id="params">参数调研口径</h3>
+        <table>
+          <thead><tr><th>参数</th><th>本报告假设</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>目标售价</td><td>€17.99 / €19.99</td><td>对标 Teletrogy €18.04、LOONARA €19.99。</td></tr>
+            <tr><td>VAT</td><td>德国 19%</td><td>净销售额 = 含税售价 / 1.19。</td></tr>
+            <tr><td>推荐费</td><td>8%-15% 敏感性</td><td>Home/Laundry 类最终以 Seller Central 费率为准。</td></tr>
+            <tr><td>FBA/配送</td><td>€3.00-€4.20</td><td>按 320-400g 软包估算，需用 FBA Calculator 复核。</td></tr>
+            <tr><td>到岸成本</td><td>€3.20-€4.80</td><td>含产品、包装、头程、损耗的开发假设。</td></tr>
+            <tr><td>广告</td><td>售价 12%-18%</td><td>Schuhwaschbeutel CPC €0.98，首月需高于普通网袋预算。</td></tr>
+            <tr><td>退货/缺陷</td><td>€0.40-€0.80/件</td><td>拉链/染色类问题会显著拉高。</td></tr>
+          </tbody>
+        </table>
+
+        <h3 id="top20">Top20 竞品参数</h3>
+        <table>
+          <thead><tr><th>ASIN</th><th>品牌</th><th>价格</th><th>月销</th><th>关键参数</th><th>风险备注</th></tr></thead>
+          <tbody>
+            <tr><td>B0CGWWRBRQ</td><td>Teletrogy</td><td>€18.04</td><td>3,087</td><td>18x32cm，400g，2 件，6 变体</td><td>黄款掉色/掉绒，拉链刮门。</td></tr>
+            <tr><td>B0FFBC967H</td><td>LOONARA</td><td>€19.99</td><td>2,677</td><td>18x32cm，390g，2 件，Amazon's Choice</td><td>拉链开、首洗损坏、EU44 边界。</td></tr>
+            <tr><td>B0DKDV313K</td><td>CNMTCCO</td><td>€14.99</td><td>1,933</td><td>28x20x4cm，320g，10% coupon</td><td>拉链/边线质量差，清洁力争议。</td></tr>
+            <tr><td>B0DJKQVYP5</td><td>suzmei</td><td>€14.69</td><td>1,697</td><td>39x19cm，360g，2 件</td><td>低评论，掉绒/破损样本少但需警惕。</td></tr>
+            <tr><td>B09YR39J7G</td><td>Dmjia</td><td>€9.98</td><td>1,412</td><td>38x21x23cm，网袋形态</td><td>低价，功能感弱。</td></tr>
+            <tr><td>B0FN3FZL2S</td><td>FOREDOO</td><td>€14.99</td><td>558</td><td>双拉链/双袋结构</td><td>新品形态，可观察。</td></tr>
+            <tr><td>B0G63T96W8</td><td>Fynley</td><td>€19.99</td><td>367</td><td>4-in-1，鞋撑/锁拉链</td><td>高客单差异化，需看后续评价。</td></tr>
+            <tr><td>B0FZP84R19</td><td>Promila</td><td>€19.93</td><td>255</td><td>到 size 50 + 刷子</td><td>大码和配件路线。</td></tr>
+            <tr><td>B0GWTSVZ5K</td><td>Vileda</td><td>€12.99</td><td>197</td><td>品牌款，Chenille</td><td>品牌入场后会抬高信任门槛。</td></tr>
+            <tr><td>B0FNLFG846</td><td>RUUDIES</td><td>€19.99</td><td>128</td><td>Trennwand + 鞋带鞋垫独立袋</td><td>结构有卖点，但销量未验证。</td></tr>
+          </tbody>
+        </table>
+        <p class="small">注：表格选取 Sorftime 自然位前 1-2 页中代表性产品，并非完整 Top20 全量明细；完整 Top20 可在下一轮批量接口中扩展。</p>
+
+        <h3 id="calculator">利润预估计算器</h3>
+        <table>
+          <thead><tr><th>方案</th><th>售价</th><th>净销售额</th><th>推荐费</th><th>FBA估算</th><th>到岸成本</th><th>广告</th><th>退货/缺陷</th><th>贡献利润</th></tr></thead>
+          <tbody>
+            <tr><td>保守</td><td>€17.99</td><td>€15.12</td><td>€2.27</td><td>€4.20</td><td>€4.80</td><td>€3.24</td><td>€0.80</td><td>-€0.19</td></tr>
+            <tr><td>基准</td><td>€19.99</td><td>€16.80</td><td>€1.34-€2.52</td><td>€3.60</td><td>€4.00</td><td>€2.80</td><td>€0.60</td><td>约 €3.28-€4.46</td></tr>
+            <tr><td>进取</td><td>€21.99</td><td>€18.48</td><td>€1.48-€2.77</td><td>€3.30</td><td>€3.40</td><td>€2.64</td><td>€0.40</td><td>约 €5.97-€7.26</td></tr>
+          </tbody>
+        </table>
+        <p class="small">利润为估算，不含仓储长期费、汇率波动和促销券。若推荐费最终按 15% 且广告 CVR 不佳，€17.99 可能无利润；建议以 €19.99 为主价位。</p>
+
+        <h3 id="recommendation">进入建议</h3>
+        <div class="panel">
+          <span class="tag">推荐进入</span>
+          <h3>首发：白/灰 2 件套锁止拉链鞋洗袋</h3>
+          <p>目标售价 €19.99，首批不要上黄色款。核心差异化：锁止拉链、低掉绒、白鞋不染色、EU46 单鞋兼容、洗衣机保护说明。主图必须能一眼看出不是普通网袋。</p>
+          <div class="bar"><span style="width:84%"></span></div>
+          <p class="small">推荐等级：84/100。理由：需求强、客单价高、竞品未垄断、痛点可用产品工程解决。</p>
+        </div>
+        <table>
+          <thead><tr><th>阶段</th><th>动作</th><th>通过标准</th></tr></thead>
+          <tbody>
+            <tr><td>打样</td><td>3 个拉链结构，2 种内绒密度，白/灰两色</td><td>20 次机洗无开袋、无拉链损坏、白鞋无染色。</td></tr>
+            <tr><td>Listing</td><td>标题覆盖 Schuhwaschbeutel / Schuhbeutel Waschmaschine / Wäschesack Schuhe</td><td>主图讲清尺寸、2 件套、拉链锁止、EU46。</td></tr>
+            <tr><td>广告</td><td>SP 精准投 Schuhwaschbeutel；短语扩 Schuhbeutel Waschmaschine</td><td>CPC 允许 €0.98 附近测试，首月 ACOS 35%-45% 可接受。</td></tr>
+            <tr><td>止损</td><td>30 天复盘差评、退货、拉链投诉</td><td>拉链/染色差评超过 3 条立即暂停补货并改版。</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <footer>
+        <p>生成时间：2026-07-02。此报告为市场进入分析，不构成法律、财务或平台合规承诺。所有费用、专利、认证、商标和最终利润需在采购和上线前单独复核。</p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
